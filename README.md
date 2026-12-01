@@ -1,3 +1,7 @@
+# DEPRECATED
+
+Project moved to [Personal git instance](https://git.pecnik.dev/FLeWz/clangd-direct-includes.nvim.git).
+
 # clangd direct includes
 
 Enables to add direct includes to to C files trough clangd completion even if include file is already indirectly included.
